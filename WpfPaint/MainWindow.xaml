@@ -52,6 +52,16 @@
             <Image Source="{Binding ImageSource}"
                    Width="{Binding Width}" Height="{Binding Height}"/>
         </DataTemplate>
+
+        <DataTemplate DataType="{x:Type models:CloudShape}">
+            <Image Source="Resources/Cloud callout.png"
+                   Width="{Binding Width}" Height="{Binding Height}"/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type models:HeartShape}">
+            <Image Source="Resources/Heart.png"
+                   Width="{Binding Width}" Height="{Binding Height}"/>
+        </DataTemplate>
     </Window.Resources>
 
     <Grid>

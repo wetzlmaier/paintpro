@@ -126,16 +126,6 @@ namespace WpfPaint.Models
                     points.Add(new Point(width * 0.32, height * 0.25));
                     break;
 
-                case ShapeType.Heart:
-                    // Simple heart approximation
-                    points.Add(new Point(width / 2, height * 0.3));
-                    points.Add(new Point(width * 0.9, 0));
-                    points.Add(new Point(width, height * 0.5));
-                    points.Add(new Point(width / 2, height));
-                    points.Add(new Point(0, height * 0.5));
-                    points.Add(new Point(width * 0.1, 0));
-                    break;
-
                 case ShapeType.Lightning:
                     points.Add(new Point(width * 0.4, 0));
                     points.Add(new Point(width * 0.1, height * 0.6));
@@ -144,15 +134,6 @@ namespace WpfPaint.Models
                     points.Add(new Point(width * 0.9, height * 0.3));
                     points.Add(new Point(width * 0.5, height * 0.3));
                     points.Add(new Point(width * 0.6, 0));
-                    break;
-
-                case ShapeType.CloudCallout:
-                    // Ellipse-ish
-                    for (int i = 0; i < 360; i += 45)
-                    {
-                        double rad = i * Math.PI / 180;
-                        points.Add(new Point(width / 2 + (width / 2) * Math.Cos(rad), height / 2 + (height / 2) * Math.Sin(rad)));
-                    }
                     break;
 
                 // Fallback for others to Rectangle

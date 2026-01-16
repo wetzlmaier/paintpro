@@ -190,4 +190,24 @@ namespace WpfPaint.Models
             return clone;
         }
     }
+
+    public class CloudShape : DrawingShape
+    {
+        public override DrawingShape Clone()
+        {
+            var clone = new CloudShape();
+            CloneProperties(clone);
+            return clone;
+        }
+    }
+
+    public class HeartShape : DrawingShape
+    {
+        public override DrawingShape Clone()
+        {
+            var clone = new HeartShape();
+            CloneProperties(clone);
+            return clone;
+        }
+    }
 }

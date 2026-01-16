@@ -206,6 +206,12 @@ namespace WpfPaint.ViewModels
                 case ShapeType.Ellipse:
                     _currentShape = new EllipseShape { Left = point.X, Top = point.Y, Width = 0, Height = 0, Stroke = stroke, StrokeThickness = StrokeThickness, Fill = fill };
                     break;
+                case ShapeType.CloudCallout:
+                    _currentShape = new CloudShape { Left = point.X, Top = point.Y, Width = 0, Height = 0, Stroke = stroke, StrokeThickness = StrokeThickness, Fill = fill };
+                    break;
+                case ShapeType.Heart:
+                    _currentShape = new HeartShape { Left = point.X, Top = point.Y, Width = 0, Height = 0, Stroke = stroke, StrokeThickness = StrokeThickness, Fill = fill };
+                    break;
                 case ShapeType.Polygon:
                     // Generic Polygon logic is complex (click to add points).
                     // Original app does drag-to-create for Stars/Arrows but click-click for "Polygon" tool.
@@ -231,7 +237,7 @@ namespace WpfPaint.ViewModels
 
         private bool IsComplexPolygon(ShapeType tool)
         {
-            return tool >= ShapeType.RightTriangle && tool <= ShapeType.Lightning;
+            return (tool >= ShapeType.RightTriangle && tool <= ShapeType.SixPointStar) || tool == ShapeType.Lightning;
         }
 
         private void OnMouseMove(object parameter)
