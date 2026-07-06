@@ -1,0 +1,33 @@
+namespace WpfPaint.Models
+{
+    public enum ShapeType
+    {
+        Pencil,
+        Eraser,
+        Airbrush,
+        Line,
+        Rectangle,
+        Ellipse,
+        RightTriangle,
+        Triangle,
+        Polygon,
+        Diamond,
+        Pentagon,
+        Hexagon,
+        RightArrow,
+        LeftArrow,
+        UpArrow,
+        DownArrow,
+        FourPointStar,
+        FivePointStar,
+        SixPointStar,
+        CloudCallout,
+        RoundedRectCallout,
+        OvalCallout,
+        Heart,
+        Lightning,
+        Text,
+        Image,
+        Fill
+    }
+}
