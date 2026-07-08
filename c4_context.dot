@@ -1,0 +1,26 @@
+digraph C4_Context {
+    graph [fontname="Arial", rankdir="TB"];
+    node [fontname="Arial", shape="box", style="rounded,filled", margin="0.2,0.2"];
+    edge [fontname="Arial", fontsize="10"];
+
+    User [
+        label="User\n[Person]\n\nA person who wants to create\nand save drawings."
+        fillcolor="#08427B"
+        fontcolor="white"
+    ];
+
+    PaintApp [
+        label="Paint Application\n[Software System]\n\nA desktop application that allows\nusers to draw, edit, and save images."
+        fillcolor="#1168BD"
+        fontcolor="white"
+    ];
+
+    FileSystem [
+        label="Local File System\n[Software System]\n\nStores the exported\nimage files."
+        fillcolor="#999999"
+        fontcolor="white"
+    ];
+
+    User -> PaintApp [label="Uses"];
+    PaintApp -> FileSystem [label="Writes images to"];
+}
